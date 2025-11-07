@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./studentdashboard.css">
+    <link rel="stylesheet" href="./addstudent.css">
+</head>
+
+<body>
+    <div class="dashboard">
+        <div class="topnav">
+            <h3>Admin dashboard</h3>
+            <button class="btn"><a href="../Login and register/logout.php" class="logout-button">Log out</a>
+            </button>
+        </div>
+        <div class="homepage">
+            <div class="sidenav">
+                <div class="myprofile">
+                    <a href="./Registerstudent.php">View Registration </a>
+
+                </div>
+
+                <div class="myprofile">
+                    <a href="./addsudent.html">Add Student</a>
+
+                </div>
+                <div class="myprofile">
+
+                    <a href="./ViewStudent.php">Edit Student</a>
+                </div>
+
+
+                <div class="myprofile">
+                    <a href="./addteacher.html">Add Teacher</a>
+
+                </div>
+                <div class="myprofile">
+                    <a href="./viewteacher.php">Edit Teacher</a>
+
+                </div>
+                <div class="myprofile">
+                    <a href="./addcourse.html">Add course</a>
+
+                </div>
+                <div class="myprofile">
+                    <a href="./viewcourse.php">Edit course</a>
+
+                </div>
+               
+
+            </div>
+            <div class="sidebody">
+                <form action="./addstudent.php" method="post" name="FORM" class="FORM" enctype="multipart/form-data"
+                onsubmit="return validform()">
+                <h2 class="heading">Add Student</h2>
+                <div class="form_container">
+                    <div class="first_field">
+                        <label>Full Name</label><br>
+                        <input type="text" name="name" id="name" class="input_text" placeholder="Enter your Name">
+                        <p class="error" id="name_error"></p>
+        
+                    </div>
+                    <div class="first_field">
+                        <label for="">Guardian Name</label><br>
+                        <input type="text" name="g_name" id="gname" class="input_text"
+                            placeholder="Enter your guardian name">
+                        <p class="error" id="gname_error"></p>
+        
+                    </div>
+                </div>
+                <div class="form_container">
+                    <div class="first_field">
+                        <label>Email</label><br>
+                        <input type="text" name="email" id="email" class="input_text" placeholder="Enter your Email ">
+                        <p class="error" id="email_error"></p>
+        
+                    </div>
+                    <div class="first_field">
+                        <label for="">Phone Number</label><br>
+                        <input type="text" name="p_number" id="p_number" class="input_text" placeholder="Enter your number">
+                        <p class="error" id="pnumber_error"></p>
+        
+                    </div>
+                </div>
+                <div class="form_container">
+                    <div class="first_field">
+                        <label>Address</label><br>
+                        <input type="text" name="address" id="address" class="input_text" placeholder="Enter your Address">
+                        <p class="error" id="add1_error"></p>
+        
+                    </div>
+                    <div class="first_field">
+                        <label for="">Date of Birth</label><br>
+                        <input type="date" name="dob" id="dob" class="input_text">
+                        <p class="error" id="dob_error"></p>
+        
+                    </div>
+                </div>
+        
+                <div class="form_container">
+                    <div class="first_field">
+                        <label>Class</label><br>
+                        <input type="text" name="class" id="class" class="input_text" placeholder="Enter your class">
+                        <p class="error" id="class_error"></p>
+        
+                    </div>
+        
+                    <div class="first_field">
+                        <label>Gender</label>
+                        <br>
+                        <br>
+                        <input type="radio" name="gender" id="gender" value="Male" checked >
+                        <label>Male</label>
+                        <input type="radio" name="gender" id="gender" value="Female">
+                        <label>Female</label>
+                       
+        
+        
+                    </div>
+                </div>
+                <div class="form_container">
+                    <div class="first_field">
+        
+                        <input type="submit" name="addstudent" id="addstudent" class="btn" value="ADD Student">
+                    </div>
+        
+        
+        
+                </div>
+            </form>
+
+
+            </div>
+
+        </div>
+    </div>
+</body>
+<script src="./addstudent.js"></script>
+</html>

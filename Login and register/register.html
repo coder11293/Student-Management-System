@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+    <div class="login">
+        <form action="register.php" method="post" onsubmit="return validateform()" name="form" id="form">
+            <div class="login-page">
+                <h2 class="loginform">
+                    Registration</h2>
+                <div class="inputbox">
+                    <div class="inputtext">
+                        <input type="text" id="name" class="inputfield" name="name" placeholder="Name">
+                        <p class="error" id="name_error"></p>
+                    </div>
+                    <div class="inputtext">
+
+                        <input type="text" id="email" class="inputfield" name="email" placeholder="Email">
+                        <p class="error" id="email_error"></p>
+                    </div>
+                    <div class="inputtext">
+
+                        <input type="password" id="password" class="inputfield" name="password" placeholder="Password">
+                        <p class="error" id="password_error"></p>
+                    </div>
+                    <div class="inputtext">
+
+                        <input type="password" id="repassword" class="inputfield" name="repassword"
+                            placeholder="Confirm Password">
+                        <p class="error" id="repassword_error"></p>
+                    </div>
+                    <div class="inputtext">
+
+                        <input type="submit" value="Register" id="btn" class="inputfield" name="">
+                    </div>
+                    <div class="inputtext">
+                        <p class="inputfield1">
+                            Already have an account? <a href="./login1.php">Login here.</a>
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+
+<script src="./register.js">
+
+</script>
+
+
+</html>

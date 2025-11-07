@@ -1,0 +1,92 @@
+
+   
+ 
+  html {
+    font-size: 62.5%;
+  
+
+    /*========== 1rem=10px========== */
+  }
+
+  /* ==============form starts here=========== */
+  form{
+    width: 60rem;
+    border-radius: 1rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+  
+  
+  
+
+  }
+
+  .head{
+    text-transform: uppercase;
+    text-align: center;
+    font-size: 3rem;
+    line-height: 7rem;
+    
+  }
+  
+
+  .form_con{
+  
+  position: relative;
+  left: 5.5rem;
+  margin-top: 2.5rem;
+  }
+  /* =====================data input box=========================== */
+  .textfield{
+   padding: 1rem;
+    width: 40rem;
+    border-radius: 0.6rem;
+    font-size: 2rem;
+    border:  0.1rem solid rgb(14, 13, 13);
+  
+  
+  }
+  
+  
+
+  
+
+
+
+
+ 
+  
+  
+  /* =================== button =========================*/
+  .button-1 {
+    border-radius: 8px;
+    border:1px solid black;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    background: transparent;
+    padding: 10px 16px;
+    text-align: center;
+    width: 14rem;
+    text-transform: capitalize;
+  }
+ 
+
+  .error{
+    font-size: 1.5rem;
+    color:rgb(240, 97, 8);
+    margin-top: 0.12rem;
+  }
+
+  .error1{
+    font-size: 15px;
+    margin-top: 18px;
+    color: red;
+}
+ 
+ 
+#description{
+height: 200px;
+}

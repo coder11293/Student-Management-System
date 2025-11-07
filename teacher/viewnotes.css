@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    font-family: sans-serif;
+  }
+  .dashboard{
+    height: 100vh;
+    width: 100%;
+  }
+  .topnav{
+    background-color:rgb(102, 177, 204);
+    height: 60px;
+    width: 100%;  
+    display: flex;
+    justify-content: space-between;  
+  
+  }
+  
+  .topnav h3{
+  font-size: 25px;
+  position: relative;
+  left:5%;
+  color: black;
+  font-weight: bold;
+  line-height: 60px;  /* it gives height to the line only */
+  }
+  
+  .logout-button{
+    
+    border: 2px solid;
+    padding:  10px;
+    border-radius: 8px;
+    color: black;
+    font-size: 20px;
+  
+  }
+  .btn{
+  position: relative;
+  right: 2%;
+  background: none; /* whiteout */
+  border: none;
+  }
+  
+  .homepage{
+    height: 90vh;
+    width: 100%;
+    position: absolute;
+    top: 60px;
+    display: flex;
+  }
+  
+  .sidenav{
+  height: 91.9vh;
+  width: 20%;
+  background-color: #424a5b;
+  }
+  
+  .sidebody{
+    
+    height: 91.9vh;
+    width: 80%;
+    /* border: solid; */
+    background-color: #e8e8e8;
+  /* background-position: 100% 100%; */
+  background-repeat: no-repeat;
+  
+    
+  }
+  
+  .myprofile
+  {
+  font-size: 25px;
+  margin: 50px 50px;
+  
+  }
+  .myprofile a
+  {
+    color: whitesmoke;
+  
+  }
+  .container{
+    margin-top: 50px;
+  }
+  
+  

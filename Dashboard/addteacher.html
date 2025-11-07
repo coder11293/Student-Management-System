@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./studentdashboard.css">
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./registration.js"></script>
+<body>
+  <div class="dashboard">
+    <div class="topnav">
+      <h3>Admin dashboard</h3>
+      <button class="btn"><a href="../Login and register/logout.php" class="logout-button">Log out</a>
+      </button>
+    </div>
+    <div class="homepage">
+      <div class="sidenav">
+        <div class="myprofile">
+          <a href="./Registerstudent.php">View Registration</a>
+
+
+        </div>
+        <div class="myprofile">
+
+          <a href="./addsudent.html">Add Student</a>
+        </div>
+        <div class="myprofile">
+
+          <a href="./ViewStudent.php">Edit Student</a>
+        </div>
+
+
+        <div class="myprofile">
+          <a href="./addteacher.html">Add Teacher</a>
+
+        </div>
+        <div class="myprofile">
+          <a href="./viewteacher.php">Edit Teacher</a>
+
+        </div>
+        <div class="myprofile">
+          <a href="./addcourse.html">Add course</a>
+
+        </div>
+        <div class="myprofile">
+          <a href="./viewcourse.php">Edit course</a>
+
+        </div>
+       
+
+      </div>
+      <div class="sidebody">
+
+        <form action="./addteacher.php" method="post" name="FORM" class="FORM" enctype="multipart/form-data"
+          onsubmit="return validform()">
+          <h1 class="head">Add Teacher</h1>
+
+          <div class="imgtext">
+            <div class="text">
+              <div class="form_con">
+                <input type="text" name="name" id="name" class="textfield" placeholder="Enter your teacher name " />
+                <p class="error" id="name_error"></p>
+              </div>
+              <!-- ===========================email============================== -->
+              <div class="form_con">
+                <input type="email" name="email" id="email" class="textfield" placeholder=" Enter your E-mail" />
+                <p class="error" id="email_error"></p>
+              </div>
+              <div class="form_con">
+                <input type="text" maxlength="10" name="number" id="number" class="textfield"
+                  placeholder="Enter your Phone number " />
+                <p class="error" id="pnumber_error"></p>
+              </div>
+              <div class="form_con">
+                <input type="text" name="description" id="description" class="textfield"
+                  placeholder="Enter your teacher description " />
+              </div>
+              
+              <div class="form_con btn">
+                <input type="file" id="file" name="file" accept="image/*"  />
+                  <input type="submit" name="submit" id="submit1" class="button-1" value="Add Teacher"/>
+                  <p class="error1" id="img_error"></p>
+              </div>
+            </div>
+
+            <!-- <div class="img">
+              <div class="container">
+                
+                <div class="img-area" data-img="">
+              
+             
+                  <h3>Upload Image</h3>
+                  <p>Image size must be less than <span>2MB</span></p>
+                </div>
+             
+                <p class="select-image">Select Image</p>
+                
+              </div>
+            </div> -->
+          </div>
+        </form>
+      </div>
+    </div>
+
+   
+</body>
+
+</html>
